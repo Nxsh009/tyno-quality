@@ -66,7 +66,7 @@ void Render::build_output_filename() {
 	// build output filename
 	int num = 1;
 	do {
-		std::string output_filename = this->m_video_name + " - blur";
+		std::string output_filename = this->m_video_name + " - tyno";
 
 		if (this->m_settings.detailed_filenames) {
 			std::string extra_details;

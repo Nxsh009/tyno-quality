@@ -2,9 +2,9 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 #include "environment.iss"
 
-#define MyAppName "blur"
+#define MyAppName "tyno Quality"
 #define MyAppVersion "2.0"
-#define MyAppPublisher "tekno"
+#define MyAppPublisher "Tyno"
 #define MyAppURL "https://f0e.github.io/blur"
 
 [Setup]
@@ -24,7 +24,7 @@ DisableProgramGroupPage=yes
 ;PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 OutputDir=.\output
-OutputBaseFilename=blur-installer
+OutputBaseFilename=tyno-quality-setup
 SetupIconFile=.\resources\blur.ico
 Compression=lzma
 SolidCompression=yes

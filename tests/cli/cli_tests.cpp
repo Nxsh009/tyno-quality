@@ -116,7 +116,7 @@ TEST_F(CLITest, SingleFileNoConfigNoOutput) {
 
 	EXPECT_TRUE(cli::run(inputs, {}, {}, false, true, true));
 
-	EXPECT_TRUE(std::filesystem::exists(m_test_video.parent_path() / (m_test_video.stem().string() + " - blur.mp4")));
+	EXPECT_TRUE(std::filesystem::exists(m_test_video.parent_path() / (m_test_video.stem().string() + " - tyno.mp4")));
 }
 
 TEST_F(CLITest, InputOutputCountMismatch) {

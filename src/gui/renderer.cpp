@@ -314,7 +314,7 @@ void gui::renderer::on_render_finished(Render* render, const tl::expected<Render
 
 		auto app_config = config_app::get_app_config();
 		if (app_config.render_failure_notifications) {
-			desktop_notification::show("Blur render failed", u::truncate_with_ellipsis(result.error(), 100));
+			desktop_notification::show("Tyno render failed", u::truncate_with_ellipsis(result.error(), 100));
 		}
 		return;
 	}
@@ -341,6 +341,6 @@ void gui::renderer::on_render_finished(Render* render, const tl::expected<Render
 
 	auto app_config = config_app::get_app_config();
 	if (app_config.render_success_notifications) {
-		desktop_notification::show("Blur render complete", "Render completed successfully");
+		desktop_notification::show("Tyno render complete", "Render completed successfully");
 	}
 }

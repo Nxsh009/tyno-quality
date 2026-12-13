@@ -4,9 +4,9 @@
 <dict>
     <!-- Application Metadata -->
     <key>CFBundleName</key>
-    <string>Blur</string>
+    <string>Tyno</string>
     <key>CFBundleDisplayName</key>
-    <string>Blur</string>
+    <string>Tyno</string>
     <key>CFBundleIdentifier</key>
     <string>com.f0e.blur</string>
     <key>CFBundleVersion</key>
@@ -14,7 +14,7 @@
     <key>CFBundleShortVersionString</key>
     <string>1.0</string>
     <key>CFBundleExecutable</key>
-    <string>Blur</string>
+    <string>Tyno</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleIconFile</key>
@@ -34,6 +34,6 @@
 
     <!-- Declare notification capability -->
     <key>NSNotificationCenterUsageDescription</key>
-    <string>Blur needs to send notifications to alert you when video renders are complete.</string>
+    <string>Tyno needs to send notifications to alert you when video renders are complete.</string>
 </dict>
 </plist>
